@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>THIVAGHAR K B — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">THIVAGHAR K B</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <img src="assets/profile.svg" alt="Profile" class="profile-img">
+        </div>
+        <div class="hero-right">
+          <h1>Hi — I'm THIVAGHAR K B</h1>
+          <p class="lead">Detail-oriented Computer Science graduate with hands-on experience in data engineering and cloud-based systems. Strong foundation in SQL-driven data processing, Python backend development, and AWS fundamentals.</p>
+          <p class="text-muted">Trichy, Tamil Nadu · 9655918053 · <a href="mailto:thivagharkb@gmail.com" style="color:var(--accent)">thivagharkb@gmail.com</a> · <a href="https://github.com/thivagharkb" style="color:var(--accent)">thivagharkb</a></p>
+          <p>
+            <a class="btn" href="#projects">See projects</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+            <a class="btn ghost" href="assets/THIVAGHAR_KB_Resume.pdf" download style="margin-left:.5rem">Download Resume</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>Objective</h2>
+      <p>Detail-oriented Computer Science graduate with hands-on experience in data engineering and cloud-based systems. Strong foundation in SQL-driven data processing, Python backend development, and AWS fundamentals. Seeking a Data & Cloud Engineering internship to contribute to real-world data pipelines and scalable backend systems.</p>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Sales & Revenue Analytics Backend System</h3>
+          <p>Designed SQL-driven data pipelines to transform transactional data into reporting-ready tables. Built backend analytics for Revenue, Month-over-Month Growth, and Average Order Value (AOV). Performed data cleaning, normalization, and schema validation; exposed processed data through REST APIs for dashboards.</p>
+          <p class="text-muted">Tech: Python, Pandas, MySQL, Flask</p>
+          <p class="card-links"><a href="#">Live</a> · <a href="#">Repo</a></p>
+        </article>
+        <article class="card">
+          <h3>Shopping Cart System with Cloud-Ready Backend</h3>
+          <p>Developed backend CRUD APIs for product and cart management, implemented automated pricing and order validation logic, built CI/CD pipelines with GitHub Actions and deployed on AWS EC2. Tested APIs with Postman.</p>
+          <p class="text-muted">Tech: Python, Flask, MySQL, GitHub Actions, AWS EC2</p>
+          <p class="card-links"><a href="#">Live</a> · <a href="#">Repo</a></p>
+        </article>
+        <article class="card">
+          <h3>PAN Number Validation & Data Quality System</h3>
+          <p>Validated and standardized 20,000+ records using SQL-based format and duplication checks. Segmented valid and invalid datasets to improve downstream reporting accuracy.</p>
+          <p class="text-muted">Tech: SQL, MySQL</p>
+          <p class="card-links"><a href="#">Report</a> · <a href="#">Repo</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li>Python</li>
+        <li>SQL</li>
+        <li>MySQL</li>
+        <li>MongoDB</li>
+        <li>AWS (EC2, S3, IAM, VPC)</li>
+        <li>Apache Airflow</li>
+        <li>Git / GitHub</li>
+        <li>Power BI</li>
+      </ul>
+    </section>
+
+    <section class="container education">
+      <h2>Education</h2>
+      <p><strong>B.E. Computer Science and Design</strong><br>Kongu Engineering College, Erode — 2022–2025 · CGPA: 7.0</p>
+      <p><strong>Diploma in Electrical and Electronics Engineering</strong><br>Government Polytechnic College, Trichy — 2019–2022 · 85%</p>
+    </section>
+
+    <section class="container certs">
+      <h2>Certifications & Achievements</h2>
+      <ul>
+        <li>Privacy and Security in Online Social Media – NPTEL (Elite + Silver)</li>
+        <li>Tata Data Visualization – Forage</li>
+        <li>2nd Prize – Web Development Competition, Kongu Engineering College</li>
+        <li>Finalist – Mobile Application Design Competition, TBI KEC</li>
+      </ul>
+    </section>
+
+    <section class="container interests">
+      <h2>Areas of Interest</h2>
+      <p>Data Engineering · Cloud Computing (AWS) · Python Backend Development</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Reach me at <a href="mailto:thivagharkb@gmail.com">thivagharkb@gmail.com</a> · 9655918053</p>
+      <form id="contact-form" action="#" onsubmit="return false;">
+        <label>
+          Your email
+          <input type="email" name="email" required placeholder="you@example.com">
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required placeholder="Hi — I'd like to chat about..."></textarea>
+        </label>
+        <p><button class="btn" id="send-btn">Send</button></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> THIVAGHAR K B. Built with ❤️.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
